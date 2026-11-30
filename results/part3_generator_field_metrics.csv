@@ -1,0 +1,11 @@
+generator,field,reports,correct,wrong,invented,not_stated,correct_pct,reported_claims,hallucinated_claims,hallucination_rate_pct,supported_field_omissions
+baseline,case_stage,30,25,5,0,0,83.33,30,5,16.67,0
+baseline,date,30,0,30,0,0,0.0,30,30,100.0,0
+baseline,defendant_name,30,1,20,9,0,3.33,30,29,96.67,0
+baseline,sentence,30,0,17,12,1,0.0,29,29,100.0,0
+baseline,total_amount,30,4,20,6,0,13.33,30,26,86.67,0
+grounded,case_stage,30,28,2,0,0,93.33,30,2,6.67,0
+grounded,date,30,7,23,0,0,23.33,15,8,53.33,15
+grounded,defendant_name,30,30,0,0,0,100.0,30,0,0.0,0
+grounded,sentence,30,4,13,2,11,13.33,19,15,78.95,0
+grounded,total_amount,30,16,8,4,2,53.33,26,10,38.46,2
